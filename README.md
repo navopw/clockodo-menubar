@@ -91,10 +91,10 @@ Read more in [PLAN.md](PLAN.md) and the [Clockodo API documentation](https://doc
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and contribution guidance.
 
-Every push to `main` runs the `Latest` workflow, which tests, builds the
-universal app, and publishes a `v1.0.<run number>` GitHub release with the ZIP
-archive and its checksum. Automatic in-app updates are intentionally not
-included.
+Releases are started by hand: run the `Latest` workflow on `main` from the
+Actions tab. It tests, builds the universal app, and publishes a `v1.0.<run
+number>` GitHub release with the ZIP archive and its checksum. Automatic in-app
+updates are intentionally not included.
 
 ## Roadmap
 
