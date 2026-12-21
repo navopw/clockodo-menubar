@@ -1,9 +1,8 @@
 name: Latest
 
+# Started by hand only, so nothing is published without a decision.
 on:
-  push:
-    branches:
-      - main
+  workflow_dispatch:
 
 permissions:
   contents: write
